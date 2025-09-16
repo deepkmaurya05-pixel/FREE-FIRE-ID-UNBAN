@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FREE FIRE ID UNBAN</title>
+  <style>
+    :root{
+      --accent:#c0331a; /* red */
+      --muted:#e9e9e9;
+      --card-bg:#fff;
+      --radius:12px;
+      --pad:18px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#f6f7fb 0%, #ffffff 100%);
+      display:flex;
+      align-items:flex-start;
+      justify-content:center;
+      min-height:100vh;
+      padding:40px 16px;
+      color:#111827;
+    }
+
+    .container{
+      width:100%;
+      max-width:420px;
+      background:var(--card-bg);
+      border-radius:18px;
+      box-shadow:0 10px 30px rgba(16,24,40,0.06);
+      padding:22px;
+      border:1px solid rgba(16,24,40,0.04);
+    }
+
+    h1{
+      margin:6px 0 18px 0;
+      font-size:30px;
+      color:var(--accent);
+      text-align:center;
+      font-weight:800;
+    }
+
+    label{
+      display:block;
+      margin-top:12px;
+      margin-bottom:8px;
+      font-weight:700;
+      font-size:15px;
+    }
+
+    .input, select, textarea{
+      width:100%;
+      box-sizing:border-box;
+      padding:14px 12px;
+      border-radius:10px;
+      border:1px solid #ddd;
+      background:#fafafa;
+      font-size:15px;
+      outline:none;
+      transition:box-shadow .12s, border-color .12s;
+    }
+
+    .input:focus, select:focus, textarea:focus{
+      box-shadow:0 6px 18px rgba(14,165,233,0.06);
+      border-color:#b6d8ff;
+      background:#fff;
+    }
+
+    .muted-helper{
+      font-size:13px;
+      color:#ff7b7b;
+      margin-left:6px;
+      font-weight:600;
+    }
+
+    .file-row{
+      display:flex;
+      align-items:center;
+      gap:8px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:18px;
+      width:100%;
+      padding:14px 16px;
+      border-radius:12px;
+      background:var(--accent);
+      color:white;
+      font-weight:700;
+      border:0;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    .small-note{font-size:13px;color:#6b7280;margin-top:6px}
+
+    .row{
+      margin-top:6px;
+    }
+    
+    .img-container{
+        display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    #ss{
+        height:300px;
+        width:300px;
+        
+    }
+
+    .pay{ 
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 10px;
+        padding-right: 10px;
+        background-color: green;
+        text-align: center ;
+        font: 200;
+        color: white;
+    }
+
+     #timer {
+      font-family: Arial, sans-serif;
+      margin-bottom: 20px;
+      font: 300;
+      color: #3b3a3a;
+    }
+     
+    #first{
+        display: block;
+    }
+    #payment{
+         display:none;
+         flex-direction: column;
+      align-items:center;
+      justify-content:center;
+    }
+
+    @media (max-width:420px){
+      body{padding:20px 12px}
+      h1{font-size:26px}
+    }
+
+    /* simple success toast */
+    .toast{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      background:#111;
+      color:#fff;
+      padding:12px 16px;
+      border-radius:10px;
+      box-shadow:0 6px 18px rgba(2,6,23,0.24);
+      display:none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="first">
+    <h1>FREE FIRE ID UNBAN</h1>
+
+    <form id="unbanForm" autocomplete="off">
+
+      <label for="uid">Account UID</label>
+      <input id="uid" name="uid" class="input" type="text" inputmode="numeric" placeholder="Enter your Free Fire UID" required />
+
+      <label for="nick">Account Nickname</label>
+      <input id="nick" name="nick" class="input" type="text" placeholder="Enter your Free Fire Nickname" required />
+
+      <label for="device">Your Device</label>
+      <select id="device" name="device" class="input" required>
+        <option value="" disabled selected>Choose your Device</option>
+        <option>Android</option>
+        <option>iOS</option>
+        <option>Emulator</option>
+        <option>Other</option>
+      </select>
+
+      <label for="server">Server/Region</label>
+      <select id="server" name="server" class="input" required>
+        <option value="" disabled selected>Select your Server</option>
+        <option>India</option>
+        <option>napal</option>
+        <option>Europe</option>
+        <option>North America</option>
+        <option>South America</option>
+      </select>
+
+      <label for="reason">Reason for Ban</label>
+      <select id="reason" name="reason" class="input" required>
+        <option value="" disabled selected>Select Reason for Ban</option>
+        <option>I used hacking</option>
+        <option>I did verbal</option>
+        <option>My friend took my free fire id and used it to cheat, which got it banned </option>
+        <option>My id banned \ suspend</option>
+        <option>Other</option>
+      </select>
+
+      <label for="level">ID Level</label>
+      <input id="level" name="level" class="input" type="number" min="0" placeholder="Your Free Fire ID Level" />
+
+      <label for="screenshot">Upload Screenshot <span class="muted-helper">(Screenshot of Ban Message)</span></label>
+      <div class="file-row">
+        <input id="screenshot" name="screenshot" type="file" accept="image/*" />
+      </div>
+
+      <button class="btn" type="submit" onclick="show()">Proceed</button>
+
+      
+    </form>
+  </div>
+   <div class="container" id="payment">
+    <img src="news.jpg" alt="img" style="height: 100px; width: auto;"/>
+    <p class="pay">Scan and Pay <span style="font: 400; font-size: larger;">299</span></p>
+    <div class="img-container">
+       <img src="paym.jpg" alt="img" id="ss"/>
+        
+    </div>
+      <p style="text-align: center;">Timer   <span id="timer">2:00</span></p>
+      <img src="pay.jpg" alt="pay" style="width: 300px; align-items: center;"/>
+      <br><br>
+      <p>*Pay and Wait to 1 hours to get Unbanned.</p>
+   </div>
+  <div class="toast" id="toast">Request sent ✅</div>
+
+  <script>
+(function(){
+  const form = document.getElementById('unbanForm');
+  const toast = document.getElementById('toast');
+  const first = document.getElementById('first');
+  const payment = document.getElementById('payment');
+  const timerDisplay = document.getElementById("timer");
+
+  let countdown;
+
+  // ✅ Modified show() function with validation
+  window.show = function () {
+    // Get input values
+    const uid = document.getElementById('uid').value.trim();
+    const nick = document.getElementById('nick').value.trim();
+
+    // Validate fields
+    if (!uid || !nick) {
+      showToast('Please fill in UID and Nickname');
+      return;
+    }
+
+    // Proceed to show payment section and start timer
+    first.style.display = 'none';
+    payment.style.display = 'flex';
+    startTimer();
+  }
+
+  function startTimer() {
+    clearInterval(countdown); // clear existing timer
+    let duration = 2 * 60; // 2 minutes in seconds
+
+    countdown = setInterval(function () {
+      const minutes = Math.floor(duration / 60);
+      const seconds = duration % 60;
+
+      timerDisplay.textContent = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+
+      if (--duration < 0) {
+        clearInterval(countdown);
+        timerDisplay.textContent = "0:00";
+      }
+    }, 1000);
+  }
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.style.display = 'block';
+    setTimeout(() => { toast.style.display = 'none'; }, 3000);
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    const data = new FormData(form);
+
+    if (!data.get('uid') || !data.get('nick')) {
+      showToast('Please fill required fields');
+      return;
+    }
+
+    const preview = {
+      uid: data.get('uid'),
+      nickname: data.get('nick'),
+      device: data.get('device'),
+      server: data.get('server'),
+      reason: data.get('reason'),
+      level: data.get('level') || 'N/A',
+      screenshot: data.get('screenshot') && data.get('screenshot').name ? data.get('screenshot').name : 'No file'
+    };
+
+    console.log('Unban request:', preview);
+    showToast('Request prepared');
+  });
+
+})();
+</script>
+
+</body>
+</html>
